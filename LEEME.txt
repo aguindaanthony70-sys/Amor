@@ -1,0 +1,15 @@
+PÁGINA PARA PAULA · DOCTORA MELLOCOS
+
+Abre index.html para probar la página en tu computadora.
+
+Para publicarla gratis con GitHub Pages:
+1. Crea una cuenta en https://github.com si todavía no tienes.
+2. Crea un repositorio público nuevo, por ejemplo: para-paula.
+3. Sube TODO el contenido de esta carpeta (index.html y la carpeta assets).
+4. En el repositorio entra a Settings > Pages.
+5. En Build and deployment selecciona Deploy from a branch.
+6. Selecciona la rama main y la carpeta / (root), guarda.
+7. GitHub te dará una dirección web cuando termine de publicar.
+
+La página usa archivos locales. No borres ni cambies de ubicación la carpeta assets.
+La música se abre desde YouTube; no se reproduce automáticamente.
